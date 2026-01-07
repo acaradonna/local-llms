@@ -1,0 +1,24 @@
+## GPU-focused requirements (NVIDIA CUDA + bitsandbytes)
+transformers>=4.36.0
+torch>=2.1.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+datasets>=2.15.0
+peft>=0.7.0
+trl>=0.7.0
+
+# Utilities
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+einops>=0.7.0
+
+# Optional but recommended
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+matplotlib>=3.8.0
+pandas>=2.1.0
+
+# Optimizations
+optimum>=1.16.0
+
+

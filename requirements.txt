@@ -1,0 +1,3 @@
+# Default to CPU-friendly dependencies
+# To install GPU extras (bitsandbytes), use: pip install -r requirements.gpu.txt
+-r requirements.cpu.txt
